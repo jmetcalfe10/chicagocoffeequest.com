@@ -1,0 +1,88 @@
+/* 
+  Quest for Caffeine - Logo Background Theme
+*/
+
+:root {
+    --primary-brown: #3D2B1F;   /* Deep espresso */
+    --light-coffee-brown: #A67C52; /* The specific light brown for your tagline */
+    --accent-gold: #C08C5D;    
+    --bg-cream: #FDF9F3;       
+    --text-color: #4A3728;     
+}
+
+body {
+    background-color: var(--bg-cream);
+    /* Logo background: Fixed in the center with a light parchment overlay for readability */
+    background-image: 
+        linear-gradient(rgba(253, 249, 243, 0.88), rgba(253, 249, 243, 0.88)), 
+        url('logo.png'); 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 700px; /* Adjust this value to make the logo larger or smaller */
+    color: var(--text-color);
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 100px 20px;
+    background: transparent; /* Allows the logo background to show through */
+}
+
+/* The Main Title */
+header h1 {
+    color: var(--primary-brown);
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+/* The Light Brown Tagline */
+.tagline {
+    color: var(--light-coffee-brown);
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Navigation Bar */
+nav {
+    background: var(--primary-brown);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-top: 3px solid var(--accent-gold);
+    border-bottom: 3px solid var(--accent-gold);
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--bg-cream);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--accent-gold);
+}
+
+/* Section Containers to keep text readable over the background */
+section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.7); /* Soft white backing for text clarity */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
